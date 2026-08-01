@@ -1,0 +1,6 @@
+{
+  "name": "AURA | Luxury Adult Personal Wellness",
+  "description": "A premium, luxury adult intimacy and personal wellness eCommerce experience inspired by Apple and Aesop. Features discreet delivery, 3D interactive product previews, wellness guide, and secure checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
